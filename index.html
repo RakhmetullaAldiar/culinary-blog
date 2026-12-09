@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Казан и Корица — кулинарный блог с домашними рецептами</title>
+  <meta name="description" content="Кулинарный блог «Казан и Корица»: рецепты по категориям, пошаговые инструкции с таймерами, калькулятор порций и комментарии читателей.">
+  <meta name="theme-color" content="#c2541d">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("kk-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}document.documentElement.classList.add("js");</script>
+</head>
+<body class="page-home">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><svg class="logo-icon" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false"><path class="steam s1" d="M24 20 c-4 -5 4 -8 0 -14"/><path class="steam s2" d="M32 18 c-4 -5 4 -8 0 -14"/><path class="steam s3" d="M40 20 c-4 -5 4 -8 0 -14"/><g class="kazan"><path d="M8 30 h48 c0 14 -10 24 -24 24 s-24 -10 -24 -24z"/><rect x="4" y="26" width="56" height="6" rx="3"/><path class="kazan-handle" d="M4 34 c-3 0 -3 6 2 6 M60 34 c3 0 3 6 -2 6"/><path class="kazan-smile" d="M18 40 q14 8 28 0"/></g></svg><span class="logo-text">Казан <em>и</em> Корица</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+      <ul class="nav-list"><li><a href="index.html" aria-current="page">Главная</a></li><li class="has-dropdown"><a href="recipes.html">Рецепты</a><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-recipes"><span class="sr-only">Показать категории</span></button><ul class="dropdown" id="dd-recipes"><li><a href="recipes.html">Все рецепты</a></li><li><a href="recipes.html?cat=breakfast">Завтраки</a></li><li><a href="recipes.html?cat=soup">Супы</a></li><li><a href="recipes.html?cat=main">Горячее</a></li><li><a href="recipes.html?cat=salad">Салаты</a></li><li><a href="recipes.html?cat=baking">Выпечка</a></li><li><a href="recipes.html?cat=dessert">Десерты</a></li></ul></li><li><a href="gallery.html">Галерея</a></li><li><a href="tips.html">Шпаргалка</a></li><li><a href="about.html">О блоге</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <a class="fav-link" href="recipes.html?fav=1" title="Избранные рецепты"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg><span class="sr-only">Избранное:</span> <span class="fav-count" data-fav-count>0</span></a>
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" title="Сменить тему"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><span class="sr-only">Тёмная тема</span></button>
+      <button class="icon-btn burger" type="button" aria-expanded="false" aria-controls="main-nav"><span class="burger-lines" aria-hidden="true"></span><span class="sr-only">Меню</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="floaty f1"></span><span class="floaty f2"></span><span class="floaty f3"></span><span class="floaty f4"></span><span class="floaty f5"></span><span class="floaty f6"></span>
+  </div>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Домашняя кухня Казахстана и не только</p>
+      <h1 id="hero-title" class="hero-title"><span class="word" style="--i:0">Готовим</span> <span class="word" style="--i:1">дома —</span> <span class="word" style="--i:2"><span class="accent">вкусно</span></span> <span class="word" style="--i:3">и</span> <span class="word" style="--i:4">без</span> <span class="word" style="--i:5">суеты</span></h1>
+      <p class="lead">Проверенные рецепты с пошаговыми таймерами, калькулятором порций и режимом готовки. Выберите блюдо по времени, категории или настроению.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="recipes.html">Смотреть рецепты <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#helper">Что приготовить?</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>8</strong> рецептов</li>
+        <li><strong>6</strong> категорий</li>
+        <li><strong>15–120</strong> минут</li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <picture>
+        <source media="(max-width: 600px)" srcset="images/hero-mobile-400.webp 400w, images/hero-mobile-800.webp 800w" sizes="100vw">
+        <img src="images/hero-1200.webp" srcset="images/hero-600.webp 600w, images/hero-1200.webp 1200w" sizes="(max-width: 1024px) 90vw, 600px" width="1200" height="900" alt="Плов на блюде с орнаментом, лепёшка, салат из помидоров и пиалы с чаем на деревянном столе" fetchpriority="high">
+      </picture>
+      <p class="hero-badge badge-time"><span aria-hidden="true">⏱</span> Плов за 2 часа</p>
+      <p class="hero-badge badge-new"><span aria-hidden="true">✦</span> Новый рецепт: баурсаки</p>
+      <svg class="anise" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 4 L58 40 L94 32 L62 52 L84 84 L50 64 L16 84 L38 52 L6 32 L42 40Z"/></svg>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="slider-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <div><p class="eyebrow">Подборка</p><h2 id="slider-title" class="section-title">Рецепты недели</h2></div>
+      <button class="btn btn-small btn-ghost slider-pause" type="button" aria-pressed="false">Пауза</button>
+    </div>
+    <div class="slider reveal" role="region" aria-roledescription="карусель" aria-label="Рецепты недели">
+      <div class="slider-viewport">
+        <div class="slider-track">
+      <div class="slide" id="slide-1" role="group" aria-roledescription="слайд" aria-label="1 из 4">
+        <div class="slide-media"><img src="images/plov-960.webp" srcset="images/plov-480.webp 480w, images/plov-960.webp 960w" sizes="(max-width: 768px) 100vw, 640px" width="960" height="720" alt="Плов с бараниной, морковью и головкой чеснока на блюде с синим орнаментом" fetchpriority="high"></div>
+        <div class="slide-body">
+          <span class="badge badge-main">Горячее</span>
+          <h3 class="slide-title">Плов с бараниной</h3>
+          <p>Классический плов в казане: рассыпчатый рис, сладкая морковь и мягкая баранина. Главное — терпение на этапе зирвака.</p>
+          <ul class="card-meta"><li>⏱ 2 ч</li><li>Средне</li><li>6 порц.</li></ul>
+          <a class="btn btn-primary" href="recipe-plov.html">Готовить <span aria-hidden="true">→</span></a>
+        </div>
+      </div><div class="slide" id="slide-2" role="group" aria-roledescription="слайд" aria-label="2 из 4">
+        <div class="slide-media"><img src="images/shakshuka-960.webp" srcset="images/shakshuka-480.webp 480w, images/shakshuka-960.webp 960w" sizes="(max-width: 768px) 100vw, 640px" width="960" height="720" alt="Четыре яйца в томатном соусе в чугунной сковороде" loading="lazy" decoding="async"></div>
+        <div class="slide-body">
+          <span class="badge badge-breakfast">Завтраки</span>
+          <h3 class="slide-title">Шакшука</h3>
+          <p>Яйца, запечённые в густом томатном соусе с перцем и специями. Готовится в одной сковороде за 25 минут.</p>
+          <ul class="card-meta"><li>⏱ 25 мин</li><li>Легко</li><li>2 порц.</li></ul>
+          <a class="btn btn-primary" href="recipe-shakshuka.html">Готовить <span aria-hidden="true">→</span></a>
+        </div>
+      </div><div class="slide" id="slide-3" role="group" aria-roledescription="слайд" aria-label="3 из 4">
+        <div class="slide-media"><img src="images/carrot-cake-960.webp" srcset="images/carrot-cake-480.webp 480w, images/carrot-cake-960.webp 960w" sizes="(max-width: 768px) 100vw, 640px" width="960" height="720" alt="Морковный торт со сливочным кремом, орехами и морковками из крема" loading="lazy" decoding="async"></div>
+        <div class="slide-body">
+          <span class="badge badge-dessert">Десерты</span>
+          <h3 class="slide-title">Морковный торт</h3>
+          <p>Влажные пряные коржи с морковью и орехами под сливочным кремом. Торт, который получается с первого раза.</p>
+          <ul class="card-meta"><li>⏱ 1 ч 30 мин</li><li>Средне</li><li>10 порц.</li></ul>
+          <a class="btn btn-primary" href="recipe-carrot-cake.html">Готовить <span aria-hidden="true">→</span></a>
+        </div>
+      </div><div class="slide" id="slide-4" role="group" aria-roledescription="слайд" aria-label="4 из 4">
+        <div class="slide-media"><img src="images/manty-960.webp" srcset="images/manty-480.webp 480w, images/manty-960.webp 960w" sizes="(max-width: 768px) 100vw, 640px" width="960" height="720" alt="Пять мантов на белой тарелке и пиала со сметаной" loading="lazy" decoding="async"></div>
+        <div class="slide-body">
+          <span class="badge badge-main">Горячее</span>
+          <h3 class="slide-title">Манты с тыквой и говядиной</h3>
+          <p>Сочные манты на пару с говядиной и тыквой. Тыква делает начинку нежнее, а зира добавляет восточный аромат.</p>
+          <ul class="card-meta"><li>⏱ 1 ч 40 мин</li><li>Средне</li><li>4 порц.</li></ul>
+          <a class="btn btn-primary" href="recipe-manty.html">Готовить <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+        </div>
+      </div>
+      <button class="slider-arrow prev" type="button" aria-label="Предыдущий слайд"><span aria-hidden="true">←</span></button>
+      <button class="slider-arrow next" type="button" aria-label="Следующий слайд"><span aria-hidden="true">→</span></button>
+      <div class="slider-dots"><button class="slider-dot" type="button" aria-label="Слайд 1" data-slide="0"></button><button class="slider-dot" type="button" aria-label="Слайд 2" data-slide="1"></button><button class="slider-dot" type="button" aria-label="Слайд 3" data-slide="2"></button><button class="slider-dot" type="button" aria-label="Слайд 4" data-slide="3"></button></div>
+      <div class="slider-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" aria-labelledby="cats-title">
+  <div class="container">
+    <div class="section-head reveal"><div><p class="eyebrow">Категории блюд</p><h2 id="cats-title" class="section-title">Что будем готовить?</h2></div><a class="link-more" href="recipes.html">Все рецепты →</a></div>
+    <ul class="cat-grid">
+      <li class="cat-tile reveal">
+        <a href="recipes.html?cat=breakfast">
+          <span class="cat-img"><img src="images/syrniki-480.webp" width="480" height="360" alt="" loading="lazy" decoding="async"></span>
+          <span class="cat-name">Завтраки</span>
+          <span class="cat-sub">Сытное начало дня · 2 рецепта</span>
+        </a>
+      </li><li class="cat-tile reveal">
+        <a href="recipes.html?cat=soup">
+          <span class="cat-img"><img src="images/soup-480.webp" width="480" height="360" alt="" loading="lazy" decoding="async"></span>
+          <span class="cat-name">Супы</span>
+          <span class="cat-sub">Тёплые и наваристые · 1 рецепт</span>
+        </a>
+      </li><li class="cat-tile reveal">
+        <a href="recipes.html?cat=main">
+          <span class="cat-img"><img src="images/plov-480.webp" width="480" height="360" alt="" loading="lazy" decoding="async"></span>
+          <span class="cat-name">Горячее</span>
+          <span class="cat-sub">Главные блюда к столу · 2 рецепта</span>
+        </a>
+      </li><li class="cat-tile reveal">
+        <a href="recipes.html?cat=salad">
+          <span class="cat-img"><img src="images/achichuk-480.webp" width="480" height="360" alt="" loading="lazy" decoding="async"></span>
+          <span class="cat-name">Салаты</span>
+          <span class="cat-sub">Свежие и быстрые · 1 рецепт</span>
+        </a>
+      </li><li class="cat-tile reveal">
+        <a href="recipes.html?cat=baking">
+          <span class="cat-img"><img src="images/baursaki-480.webp" width="480" height="360" alt="" loading="lazy" decoding="async"></span>
+          <span class="cat-name">Выпечка</span>
+          <span class="cat-sub">К чаю и для гостей · 1 рецепт</span>
+        </a>
+      </li><li class="cat-tile reveal">
+        <a href="recipes.html?cat=dessert">
+          <span class="cat-img"><img src="images/carrot-cake-480.webp" width="480" height="360" alt="" loading="lazy" decoding="async"></span>
+          <span class="cat-name">Десерты</span>
+          <span class="cat-sub">Сладкий финал · 1 рецепт</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="latest-title">
+  <div class="container">
+    <div class="section-head reveal"><div><p class="eyebrow">Свежее в блоге</p><h2 id="latest-title" class="section-title">Новые рецепты</h2></div><a class="link-more" href="recipes.html">Весь каталог →</a></div>
+    <div class="card-grid">
+<article class="recipe-card reveal" data-id="syrniki" data-category="breakfast" data-time="30" data-level="easy" data-kcal="390" data-title="Сырники со сметаной">
+  <a class="card-media" href="recipe-syrniki.html" tabindex="-1" aria-hidden="true"><img src="images/syrniki-960.webp" srcset="images/syrniki-480.webp 480w, images/syrniki-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 380px" width="960" height="720" alt="" loading="lazy" decoding="async"></a>
+  <div class="card-body">
+    <span class="badge badge-breakfast">Завтраки</span>
+    <h3 class="card-title"><a href="recipe-syrniki.html">Сырники со сметаной</a></h3>
+    <p class="card-text">Нежные сырники с золотистой корочкой на завтрак. Секрет — протёртый творог и минимум муки.</p>
+    <ul class="card-meta">
+      <li><span class="meta-icon" aria-hidden="true">⏱</span>30 мин</li>
+      <li><span class="meta-icon" aria-hidden="true">◔</span>Легко</li>
+      <li><span class="meta-icon" aria-hidden="true">🔥</span>390 ккал</li>
+    </ul>
+  </div>
+  <button class="fav-btn" type="button" data-fav="syrniki" aria-pressed="false" aria-label="Добавить «Сырники со сметаной» в избранное"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>
+</article><article class="recipe-card reveal" data-id="soup" data-category="soup" data-time="75" data-level="easy" data-kcal="280" data-title="Куриный суп с домашней лапшой">
+  <a class="card-media" href="recipe-soup.html" tabindex="-1" aria-hidden="true"><img src="images/soup-960.webp" srcset="images/soup-480.webp 480w, images/soup-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 380px" width="960" height="720" alt="" loading="lazy" decoding="async"></a>
+  <div class="card-body">
+    <span class="badge badge-soup">Супы</span>
+    <h3 class="card-title"><a href="recipe-soup.html">Куриный суп с домашней лапшой</a></h3>
+    <p class="card-text">Прозрачный куриный бульон с тонкой домашней лапшой — лучшее блюдо для холодного вечера.</p>
+    <ul class="card-meta">
+      <li><span class="meta-icon" aria-hidden="true">⏱</span>1 ч 15 мин</li>
+      <li><span class="meta-icon" aria-hidden="true">◔</span>Легко</li>
+      <li><span class="meta-icon" aria-hidden="true">🔥</span>280 ккал</li>
+    </ul>
+  </div>
+  <button class="fav-btn" type="button" data-fav="soup" aria-pressed="false" aria-label="Добавить «Куриный суп с домашней лапшой» в избранное"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>
+</article><article class="recipe-card reveal" data-id="baursaki" data-category="baking" data-time="120" data-level="medium" data-kcal="330" data-title="Баурсаки">
+  <a class="card-media" href="recipe-baursaki.html" tabindex="-1" aria-hidden="true"><img src="images/baursaki-960.webp" srcset="images/baursaki-480.webp 480w, images/baursaki-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 380px" width="960" height="720" alt="" loading="lazy" decoding="async"></a>
+  <div class="card-body">
+    <span class="badge badge-baking">Выпечка</span>
+    <h3 class="card-title"><a href="recipe-baursaki.html">Баурсаки</a></h3>
+    <p class="card-text">Пышные баурсаки из дрожжевого теста — символ казахского гостеприимства и лучшая пара к чаю.</p>
+    <ul class="card-meta">
+      <li><span class="meta-icon" aria-hidden="true">⏱</span>2 ч</li>
+      <li><span class="meta-icon" aria-hidden="true">◔</span>Средне</li>
+      <li><span class="meta-icon" aria-hidden="true">🔥</span>330 ккал</li>
+    </ul>
+  </div>
+  <button class="fav-btn" type="button" data-fav="baursaki" aria-pressed="false" aria-label="Добавить «Баурсаки» в избранное"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>
+</article><article class="recipe-card reveal" data-id="achichuk" data-category="salad" data-time="15" data-level="easy" data-kcal="45" data-title="Салат «Ачичук»">
+  <a class="card-media" href="recipe-achichuk.html" tabindex="-1" aria-hidden="true"><img src="images/achichuk-960.webp" srcset="images/achichuk-480.webp 480w, images/achichuk-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 380px" width="960" height="720" alt="" loading="lazy" decoding="async"></a>
+  <div class="card-body">
+    <span class="badge badge-salad">Салаты</span>
+    <h3 class="card-title"><a href="recipe-achichuk.html">Салат «Ачичук»</a></h3>
+    <p class="card-text">Свежий салат из тонко нарезанных помидоров и лука. Обязательный спутник плова и мяса.</p>
+    <ul class="card-meta">
+      <li><span class="meta-icon" aria-hidden="true">⏱</span>15 мин</li>
+      <li><span class="meta-icon" aria-hidden="true">◔</span>Легко</li>
+      <li><span class="meta-icon" aria-hidden="true">🔥</span>45 ккал</li>
+    </ul>
+  </div>
+  <button class="fav-btn" type="button" data-fav="achichuk" aria-pressed="false" aria-label="Добавить «Салат «Ачичук»» в избранное"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>
+</article><article class="recipe-card reveal" data-id="manty" data-category="main" data-time="100" data-level="medium" data-kcal="540" data-title="Манты с тыквой и говядиной">
+  <a class="card-media" href="recipe-manty.html" tabindex="-1" aria-hidden="true"><img src="images/manty-960.webp" srcset="images/manty-480.webp 480w, images/manty-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 380px" width="960" height="720" alt="" loading="lazy" decoding="async"></a>
+  <div class="card-body">
+    <span class="badge badge-main">Горячее</span>
+    <h3 class="card-title"><a href="recipe-manty.html">Манты с тыквой и говядиной</a></h3>
+    <p class="card-text">Сочные манты на пару с говядиной и тыквой. Тыква делает начинку нежнее, а зира добавляет восточный аромат.</p>
+    <ul class="card-meta">
+      <li><span class="meta-icon" aria-hidden="true">⏱</span>1 ч 40 мин</li>
+      <li><span class="meta-icon" aria-hidden="true">◔</span>Средне</li>
+      <li><span class="meta-icon" aria-hidden="true">🔥</span>540 ккал</li>
+    </ul>
+  </div>
+  <button class="fav-btn" type="button" data-fav="manty" aria-pressed="false" aria-label="Добавить «Манты с тыквой и говядиной» в избранное"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>
+</article><article class="recipe-card reveal" data-id="carrot-cake" data-category="dessert" data-time="90" data-level="medium" data-kcal="480" data-title="Морковный торт">
+  <a class="card-media" href="recipe-carrot-cake.html" tabindex="-1" aria-hidden="true"><img src="images/carrot-cake-960.webp" srcset="images/carrot-cake-480.webp 480w, images/carrot-cake-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 380px" width="960" height="720" alt="" loading="lazy" decoding="async"></a>
+  <div class="card-body">
+    <span class="badge badge-dessert">Десерты</span>
+    <h3 class="card-title"><a href="recipe-carrot-cake.html">Морковный торт</a></h3>
+    <p class="card-text">Влажные пряные коржи с морковью и орехами под сливочным кремом. Торт, который получается с первого раза.</p>
+    <ul class="card-meta">
+      <li><span class="meta-icon" aria-hidden="true">⏱</span>1 ч 30 мин</li>
+      <li><span class="meta-icon" aria-hidden="true">◔</span>Средне</li>
+      <li><span class="meta-icon" aria-hidden="true">🔥</span>480 ккал</li>
+    </ul>
+  </div>
+  <button class="fav-btn" type="button" data-fav="carrot-cake" aria-pressed="false" aria-label="Добавить «Морковный торт» в избранное"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section helper-section" id="helper" aria-labelledby="helper-title">
+  <div class="container helper-grid">
+    <div class="helper-intro reveal">
+      <div class="mascot" aria-hidden="true">
+        <svg viewBox="0 0 120 110" width="150" height="138" focusable="false"><g class="mascot-steam"><path d="M45 28 c-6 -8 6 -12 0 -22"/><path d="M60 24 c-6 -8 6 -12 0 -22"/><path d="M75 28 c-6 -8 6 -12 0 -22"/></g>
+        <g class="mascot-body"><path d="M14 46 h92 c0 30 -20 52 -46 52 s-46 -22 -46 -52z"/><rect x="8" y="38" width="104" height="12" rx="6"/><circle class="eye" cx="44" cy="66" r="5"/><circle class="eye" cx="76" cy="66" r="5"/><path class="mouth" d="M46 80 q14 10 28 0"/></g></svg>
+      </div>
+      <p class="eyebrow">Помощник</p>
+      <h2 id="helper-title" class="section-title">Что приготовить?</h2>
+      <p class="mascot-says" id="mascot-says" aria-live="polite">Привет! Я Казанчик. Расскажите, сколько у вас времени, и я подберу рецепт.</p>
+    </div>
+    <form class="helper-form reveal" id="helper-form" action="recipes.html" method="get">
+      <fieldset>
+        <legend>Сколько у вас времени?</legend>
+        <div class="chip-group">
+          <label class="chip"><input type="radio" name="time" value="30"> до 30 минут</label>
+          <label class="chip"><input type="radio" name="time" value="90"> до 1,5 часа</label>
+          <label class="chip"><input type="radio" name="time" value="" checked> не важно</label>
+        </div>
+      </fieldset>
+      <div class="form-row">
+        <div class="field">
+          <label for="helper-cat">Категория</label>
+          <select id="helper-cat" name="cat"><option value="">Любая</option><option value="breakfast">Завтраки</option><option value="soup">Супы</option><option value="main">Горячее</option><option value="salad">Салаты</option><option value="baking">Выпечка</option><option value="dessert">Десерты</option></select>
+        </div>
+        <div class="field">
+          <label for="helper-level">Сложность</label>
+          <select id="helper-level" name="level"><option value="">Любая</option><option value="easy">Легко</option><option value="medium">Средне</option></select>
+        </div>
+      </div>
+      <p class="helper-count" id="helper-count">Подходит рецептов: 8</p>
+      <ul class="helper-results" id="helper-results"></ul>
+      <button class="btn btn-primary" type="submit">Показать в каталоге <span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+  <script type="application/json" id="recipes-data">[{"id": "plov", "title": "Плов с бараниной", "cat": "main", "catName": "Горячее", "time": 120, "level": "medium", "image": "plov"}, {"id": "manty", "title": "Манты с тыквой и говядиной", "cat": "main", "catName": "Горячее", "time": 100, "level": "medium", "image": "manty"}, {"id": "syrniki", "title": "Сырники со сметаной", "cat": "breakfast", "catName": "Завтраки", "time": 30, "level": "easy", "image": "syrniki"}, {"id": "shakshuka", "title": "Шакшука", "cat": "breakfast", "catName": "Завтраки", "time": 25, "level": "easy", "image": "shakshuka"}, {"id": "soup", "title": "Куриный суп с домашней лапшой", "cat": "soup", "catName": "Супы", "time": 75, "level": "easy", "image": "soup"}, {"id": "achichuk", "title": "Салат «Ачичук»", "cat": "salad", "catName": "Салаты", "time": 15, "level": "easy", "image": "achichuk"}, {"id": "baursaki", "title": "Баурсаки", "cat": "baking", "catName": "Выпечка", "time": 120, "level": "medium", "image": "baursaki"}, {"id": "carrot-cake", "title": "Морковный торт", "cat": "dessert", "catName": "Десерты", "time": 90, "level": "medium", "image": "carrot-cake"}]</script>
+</section>
+
+<section class="section video-section" aria-labelledby="video-title">
+  <div class="container video-grid">
+    <div class="video-text reveal">
+      <p class="eyebrow">Видео</p>
+      <h2 id="video-title" class="section-title">Восемь блюд за 20 секунд</h2>
+      <p>Короткий ролик со всеми рецептами блога: от сырников на завтрак до морковного торта. Включите его, чтобы выбрать, что приготовить сегодня.</p>
+      <a class="btn btn-ghost" href="recipes.html">Открыть каталог</a>
+    </div>
+    <figure class="video-frame reveal">
+      <video controls muted playsinline preload="none" poster="media/dishes-week-poster.webp" width="960" height="540">
+        <source src="media/dishes-week.webm" type="video/webm">
+        Ваш браузер не поддерживает видео WebM.
+      </video>
+      <figcaption>Ролик собран из иллюстраций блюд блога.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="section section-tint" aria-labelledby="reviews-title">
+  <div class="container">
+    <div class="section-head reveal"><div><p class="eyebrow">Комментарии</p><h2 id="reviews-title" class="section-title">Читатели готовят</h2></div></div>
+    <ul class="quote-grid">
+      <li class="quote-card reveal">
+        <p class="stars"><span class="sr-only">Оценка 5 из 5</span><span aria-hidden="true">★★★★★</span></p>
+        <blockquote><p>Готовила по шагам с таймерами — рис впервые получился рассыпчатым. Спасибо за подсказку про отверстия до дна!</p></blockquote>
+        <p class="quote-meta"><strong>Айгерим</strong> о рецепте <a href="recipe-plov.html#comments">«Плов с бараниной»</a></p>
+      </li><li class="quote-card reveal">
+        <p class="stars"><span class="sr-only">Оценка 5 из 5</span><span aria-hidden="true">★★★★★</span></p>
+        <blockquote><p>Протирала творог через сито — сырники нежные, как в кафе.</p></blockquote>
+        <p class="quote-meta"><strong>Ольга</strong> о рецепте <a href="recipe-syrniki.html#comments">«Сырники со сметаной»</a></p>
+      </li><li class="quote-card reveal">
+        <p class="stars"><span class="sr-only">Оценка 5 из 5</span><span aria-hidden="true">★★★★★</span></p>
+        <blockquote><p>Пёк впервые в жизни — получилось. Крем не расслоился.</p></blockquote>
+        <p class="quote-meta"><strong>Дмитрий</strong> о рецепте <a href="recipe-carrot-cake.html#comments">«Морковный торт»</a></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="subscribe-title">
+  <div class="container">
+    <div class="subscribe reveal">
+      <div>
+        <h2 id="subscribe-title" class="section-title">Новый рецепт каждую пятницу</h2>
+        <p>Оставьте email — пришлём рецепт выходного дня. Учебная форма: адрес проверяется, но никуда не отправляется.</p>
+      </div>
+      <form class="subscribe-form" id="subscribe-form" action="#" method="post" novalidate>
+        <label class="sr-only" for="subscribe-email">Email</label>
+        <input id="subscribe-email" name="email" type="email" placeholder="name@example.com" required autocomplete="email">
+        <button class="btn btn-primary" type="submit">Подписаться</button>
+        <p class="form-message" id="subscribe-message" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo-footer" href="index.html"><svg class="logo-icon" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false"><path class="steam s1" d="M24 20 c-4 -5 4 -8 0 -14"/><path class="steam s2" d="M32 18 c-4 -5 4 -8 0 -14"/><path class="steam s3" d="M40 20 c-4 -5 4 -8 0 -14"/><g class="kazan"><path d="M8 30 h48 c0 14 -10 24 -24 24 s-24 -10 -24 -24z"/><rect x="4" y="26" width="56" height="6" rx="3"/><path class="kazan-handle" d="M4 34 c-3 0 -3 6 2 6 M60 34 c3 0 3 6 -2 6"/><path class="kazan-smile" d="M18 40 q14 8 28 0"/></g></svg><span class="logo-text">Казан <em>и</em> Корица</span></a>
+      <p>Домашние рецепты с понятными шагами, таймерами и калькулятором порций.</p>
+    </div>
+    <nav aria-label="Разделы сайта"><h2 class="footer-title">Разделы</h2><ul><li><a href="index.html">Главная</a></li><li><a href="recipes.html">Рецепты</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="tips.html">Шпаргалка</a></li><li><a href="about.html">О блоге</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+    <div><h2 class="footer-title">Категории</h2><ul><li><a href="recipes.html?cat=breakfast">Завтраки</a></li><li><a href="recipes.html?cat=soup">Супы</a></li><li><a href="recipes.html?cat=main">Горячее</a></li><li><a href="recipes.html?cat=salad">Салаты</a></li><li><a href="recipes.html?cat=baking">Выпечка</a></li><li><a href="recipes.html?cat=dessert">Десерты</a></li></ul></div>
+    <div><h2 class="footer-title">Связь</h2><ul><li><a href="mailto:hello@kazan-korica.example">hello@kazan-korica.example</a></li><li><a href="contacts.html#feedback">Форма обратной связи</a></li><li>Казахстан</li></ul></div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 «Казан и Корица». Учебный проект: рецепты, иллюстрации и комментарии — демонстрационные.</p>
+  </div>
+</footer>
+<button class="back-to-top" type="button" aria-label="Наверх"><span aria-hidden="true">↑</span></button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+<script src="js/home.js" defer></script>
+</body>
+</html>

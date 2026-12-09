@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Галерея — Казан и Корица</title>
+  <meta name="description" content="Фотогалерея блюд, специй и кухонных моментов блога с просмотром в модальном окне.">
+  <meta name="theme-color" content="#c2541d">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("kk-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}document.documentElement.classList.add("js");</script>
+</head>
+<body class="page-gallery">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><svg class="logo-icon" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false"><path class="steam s1" d="M24 20 c-4 -5 4 -8 0 -14"/><path class="steam s2" d="M32 18 c-4 -5 4 -8 0 -14"/><path class="steam s3" d="M40 20 c-4 -5 4 -8 0 -14"/><g class="kazan"><path d="M8 30 h48 c0 14 -10 24 -24 24 s-24 -10 -24 -24z"/><rect x="4" y="26" width="56" height="6" rx="3"/><path class="kazan-handle" d="M4 34 c-3 0 -3 6 2 6 M60 34 c3 0 3 6 -2 6"/><path class="kazan-smile" d="M18 40 q14 8 28 0"/></g></svg><span class="logo-text">Казан <em>и</em> Корица</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+      <ul class="nav-list"><li><a href="index.html">Главная</a></li><li class="has-dropdown"><a href="recipes.html">Рецепты</a><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-recipes"><span class="sr-only">Показать категории</span></button><ul class="dropdown" id="dd-recipes"><li><a href="recipes.html">Все рецепты</a></li><li><a href="recipes.html?cat=breakfast">Завтраки</a></li><li><a href="recipes.html?cat=soup">Супы</a></li><li><a href="recipes.html?cat=main">Горячее</a></li><li><a href="recipes.html?cat=salad">Салаты</a></li><li><a href="recipes.html?cat=baking">Выпечка</a></li><li><a href="recipes.html?cat=dessert">Десерты</a></li></ul></li><li><a href="gallery.html" aria-current="page">Галерея</a></li><li><a href="tips.html">Шпаргалка</a></li><li><a href="about.html">О блоге</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <a class="fav-link" href="recipes.html?fav=1" title="Избранные рецепты"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg><span class="sr-only">Избранное:</span> <span class="fav-count" data-fav-count>0</span></a>
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" title="Сменить тему"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><span class="sr-only">Тёмная тема</span></button>
+      <button class="icon-btn burger" type="button" aria-expanded="false" aria-controls="main-nav"><span class="burger-lines" aria-hidden="true"></span><span class="sr-only">Меню</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Галерея</li></ol></nav>
+    <h1 class="page-title">Галерея</h1>
+    <p class="lead">Блюда, ингредиенты и чаепития из блога. Нажмите на снимок, чтобы открыть его крупно; листайте стрелками или свайпом.</p>
+  </div>
+</section>
+<section class="section section-compact" aria-label="Снимки">
+  <div class="container">
+    <div class="filter-chips" role="group" aria-label="Темы галереи"><button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Все</button><button class="filter-chip" type="button" data-filter="dishes" aria-pressed="false">Блюда</button><button class="filter-chip" type="button" data-filter="sweet" aria-pressed="false">Выпечка и сладкое</button><button class="filter-chip" type="button" data-filter="kitchen" aria-pressed="false">На кухне</button></div>
+    <ul class="gallery-grid" id="gallery">
+      <li class="g-item g-wide reveal" data-group="dishes">
+        <button class="g-btn" type="button" data-index="0" data-full="images/plov-960.webp" data-title="Плов с бараниной" data-caption="Рассыпчатый рис и сладкая морковь">
+          <img src="images/plov-480.webp" srcset="images/plov-480.webp 480w, images/plov-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Плов с бараниной: Рассыпчатый рис и сладкая морковь" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Плов с бараниной</strong> Рассыпчатый рис и сладкая морковь</span>
+        </button>
+      </li><li class="g-item reveal" data-group="dishes">
+        <button class="g-btn" type="button" data-index="1" data-full="images/syrniki-960.webp" data-title="Сырники" data-caption="Завтрак со сметаной и ягодами">
+          <img src="images/syrniki-480.webp" srcset="images/syrniki-480.webp 480w, images/syrniki-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Сырники: Завтрак со сметаной и ягодами" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Сырники</strong> Завтрак со сметаной и ягодами</span>
+        </button>
+      </li><li class="g-item reveal" data-group="kitchen">
+        <button class="g-btn" type="button" data-index="2" data-full="images/spices-960.webp" data-title="Специи" data-caption="Паприка, куркума, зира, перец и корица">
+          <img src="images/spices-480.webp" srcset="images/spices-480.webp 480w, images/spices-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Специи: Паприка, куркума, зира, перец и корица" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Специи</strong> Паприка, куркума, зира, перец и корица</span>
+        </button>
+      </li><li class="g-item reveal" data-group="sweet">
+        <button class="g-btn" type="button" data-index="3" data-full="images/baursaki-960.webp" data-title="Баурсаки" data-caption="Пышное дрожжевое тесто к чаю">
+          <img src="images/baursaki-480.webp" srcset="images/baursaki-480.webp 480w, images/baursaki-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Баурсаки: Пышное дрожжевое тесто к чаю" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Баурсаки</strong> Пышное дрожжевое тесто к чаю</span>
+        </button>
+      </li><li class="g-item g-tall reveal" data-group="dishes">
+        <button class="g-btn" type="button" data-index="4" data-full="images/shakshuka-960.webp" data-title="Шакшука" data-caption="Яйца в томатном соусе">
+          <img src="images/shakshuka-480.webp" srcset="images/shakshuka-480.webp 480w, images/shakshuka-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Шакшука: Яйца в томатном соусе" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Шакшука</strong> Яйца в томатном соусе</span>
+        </button>
+      </li><li class="g-item reveal" data-group="kitchen">
+        <button class="g-btn" type="button" data-index="5" data-full="images/vegetables-960.webp" data-title="Овощи с рынка" data-caption="Морковь, помидоры, лук и перец">
+          <img src="images/vegetables-480.webp" srcset="images/vegetables-480.webp 480w, images/vegetables-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Овощи с рынка: Морковь, помидоры, лук и перец" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Овощи с рынка</strong> Морковь, помидоры, лук и перец</span>
+        </button>
+      </li><li class="g-item reveal" data-group="dishes">
+        <button class="g-btn" type="button" data-index="6" data-full="images/achichuk-960.webp" data-title="Салат «Ачичук»" data-caption="Помидоры, лук и зелень">
+          <img src="images/achichuk-480.webp" srcset="images/achichuk-480.webp 480w, images/achichuk-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Салат «Ачичук»: Помидоры, лук и зелень" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Салат «Ачичук»</strong> Помидоры, лук и зелень</span>
+        </button>
+      </li><li class="g-item g-wide reveal" data-group="sweet">
+        <button class="g-btn" type="button" data-index="7" data-full="images/carrot-cake-960.webp" data-title="Морковный торт" data-caption="Сливочный крем и орехи">
+          <img src="images/carrot-cake-480.webp" srcset="images/carrot-cake-480.webp 480w, images/carrot-cake-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Морковный торт: Сливочный крем и орехи" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Морковный торт</strong> Сливочный крем и орехи</span>
+        </button>
+      </li><li class="g-item reveal" data-group="kitchen">
+        <button class="g-btn" type="button" data-index="8" data-full="images/tea-960.webp" data-title="Чаепитие" data-caption="Чайник, пиалы и сухофрукты">
+          <img src="images/tea-480.webp" srcset="images/tea-480.webp 480w, images/tea-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Чаепитие: Чайник, пиалы и сухофрукты" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Чаепитие</strong> Чайник, пиалы и сухофрукты</span>
+        </button>
+      </li><li class="g-item reveal" data-group="dishes">
+        <button class="g-btn" type="button" data-index="9" data-full="images/manty-960.webp" data-title="Манты" data-caption="На пару, с тыквой и говядиной">
+          <img src="images/manty-480.webp" srcset="images/manty-480.webp 480w, images/manty-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Манты: На пару, с тыквой и говядиной" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Манты</strong> На пару, с тыквой и говядиной</span>
+        </button>
+      </li><li class="g-item g-tall reveal" data-group="dishes">
+        <button class="g-btn" type="button" data-index="10" data-full="images/kazan-960.webp" data-title="Плов в казане" data-caption="Финальный этап — томление под крышкой">
+          <img src="images/kazan-480.webp" srcset="images/kazan-480.webp 480w, images/kazan-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Плов в казане: Финальный этап — томление под крышкой" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Плов в казане</strong> Финальный этап — томление под крышкой</span>
+        </button>
+      </li><li class="g-item reveal" data-group="dishes">
+        <button class="g-btn" type="button" data-index="11" data-full="images/soup-960.webp" data-title="Куриный суп" data-caption="Бульон с домашней лапшой">
+          <img src="images/soup-480.webp" srcset="images/soup-480.webp 480w, images/soup-960.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 400px" width="480" height="360" alt="Куриный суп: Бульон с домашней лапшой" loading="lazy" decoding="async">
+          <span class="g-caption"><strong>Куриный суп</strong> Бульон с домашней лапшой</span>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+  <figure class="lb-figure">
+    <img class="lb-img" src="images/plov-960.webp" width="960" height="720" alt="">
+    <figcaption><h2 id="lb-title" class="lb-title">Плов</h2><p class="lb-caption"></p><p class="lb-counter"></p></figcaption>
+  </figure>
+  <button class="icon-btn lb-close" type="button" aria-label="Закрыть">✕</button>
+  <button class="lb-arrow lb-prev" type="button" aria-label="Предыдущий снимок">←</button>
+  <button class="lb-arrow lb-next" type="button" aria-label="Следующий снимок">→</button>
+</dialog>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo-footer" href="index.html"><svg class="logo-icon" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false"><path class="steam s1" d="M24 20 c-4 -5 4 -8 0 -14"/><path class="steam s2" d="M32 18 c-4 -5 4 -8 0 -14"/><path class="steam s3" d="M40 20 c-4 -5 4 -8 0 -14"/><g class="kazan"><path d="M8 30 h48 c0 14 -10 24 -24 24 s-24 -10 -24 -24z"/><rect x="4" y="26" width="56" height="6" rx="3"/><path class="kazan-handle" d="M4 34 c-3 0 -3 6 2 6 M60 34 c3 0 3 6 -2 6"/><path class="kazan-smile" d="M18 40 q14 8 28 0"/></g></svg><span class="logo-text">Казан <em>и</em> Корица</span></a>
+      <p>Домашние рецепты с понятными шагами, таймерами и калькулятором порций.</p>
+    </div>
+    <nav aria-label="Разделы сайта"><h2 class="footer-title">Разделы</h2><ul><li><a href="index.html">Главная</a></li><li><a href="recipes.html">Рецепты</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="tips.html">Шпаргалка</a></li><li><a href="about.html">О блоге</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+    <div><h2 class="footer-title">Категории</h2><ul><li><a href="recipes.html?cat=breakfast">Завтраки</a></li><li><a href="recipes.html?cat=soup">Супы</a></li><li><a href="recipes.html?cat=main">Горячее</a></li><li><a href="recipes.html?cat=salad">Салаты</a></li><li><a href="recipes.html?cat=baking">Выпечка</a></li><li><a href="recipes.html?cat=dessert">Десерты</a></li></ul></div>
+    <div><h2 class="footer-title">Связь</h2><ul><li><a href="mailto:hello@kazan-korica.example">hello@kazan-korica.example</a></li><li><a href="contacts.html#feedback">Форма обратной связи</a></li><li>Казахстан</li></ul></div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 «Казан и Корица». Учебный проект: рецепты, иллюстрации и комментарии — демонстрационные.</p>
+  </div>
+</footer>
+<button class="back-to-top" type="button" aria-label="Наверх"><span aria-hidden="true">↑</span></button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+<script src="js/gallery.js" defer></script>
+</body>
+</html>

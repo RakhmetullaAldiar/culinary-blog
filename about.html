@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О блоге — Казан и Корица</title>
+  <meta name="description" content="История и принципы кулинарного блога «Казан и Корица»: как мы проверяем рецепты, карта сайта и ответы на вопросы.">
+  <meta name="theme-color" content="#c2541d">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("kk-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}document.documentElement.classList.add("js");</script>
+</head>
+<body class="page-about">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><svg class="logo-icon" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false"><path class="steam s1" d="M24 20 c-4 -5 4 -8 0 -14"/><path class="steam s2" d="M32 18 c-4 -5 4 -8 0 -14"/><path class="steam s3" d="M40 20 c-4 -5 4 -8 0 -14"/><g class="kazan"><path d="M8 30 h48 c0 14 -10 24 -24 24 s-24 -10 -24 -24z"/><rect x="4" y="26" width="56" height="6" rx="3"/><path class="kazan-handle" d="M4 34 c-3 0 -3 6 2 6 M60 34 c3 0 3 6 -2 6"/><path class="kazan-smile" d="M18 40 q14 8 28 0"/></g></svg><span class="logo-text">Казан <em>и</em> Корица</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Основное меню">
+      <ul class="nav-list"><li><a href="index.html">Главная</a></li><li class="has-dropdown"><a href="recipes.html">Рецепты</a><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="dd-recipes"><span class="sr-only">Показать категории</span></button><ul class="dropdown" id="dd-recipes"><li><a href="recipes.html">Все рецепты</a></li><li><a href="recipes.html?cat=breakfast">Завтраки</a></li><li><a href="recipes.html?cat=soup">Супы</a></li><li><a href="recipes.html?cat=main">Горячее</a></li><li><a href="recipes.html?cat=salad">Салаты</a></li><li><a href="recipes.html?cat=baking">Выпечка</a></li><li><a href="recipes.html?cat=dessert">Десерты</a></li></ul></li><li><a href="gallery.html">Галерея</a></li><li><a href="tips.html">Шпаргалка</a></li><li><a href="about.html" aria-current="page">О блоге</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <a class="fav-link" href="recipes.html?fav=1" title="Избранные рецепты"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.3 2.4.7-1.3 2.2-2.4 4.3-2.4 3.7 0 5.8 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg><span class="sr-only">Избранное:</span> <span class="fav-count" data-fav-count>0</span></a>
+      <button class="icon-btn theme-toggle" type="button" aria-pressed="false" title="Сменить тему"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><span class="sr-only">Тёмная тема</span></button>
+      <button class="icon-btn burger" type="button" aria-expanded="false" aria-controls="main-nav"><span class="burger-lines" aria-hidden="true"></span><span class="sr-only">Меню</span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container about-hero">
+    <div>
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">О блоге</li></ol></nav>
+      <h1 class="page-title">Кухня, где всё <span class="accent">понятно</span></h1>
+      <p class="lead">«Казан и Корица» — блог о домашней еде: от плова в казане до морковного торта с корицей. Мы пишем рецепты так, чтобы по ним мог готовить человек, который только учится.</p>
+    </div>
+    <figure class="about-photo reveal"><img src="images/tea-960.webp" srcset="images/tea-480.webp 480w, images/tea-960.webp 960w" sizes="(max-width: 900px) 100vw, 520px" width="960" height="720" alt="Чайник с синим орнаментом, пиалы с чаем и сухофрукты на терракотовой скатерти" fetchpriority="high"></figure>
+  </div>
+</section>
+<section class="section section-compact" aria-labelledby="values-title">
+  <div class="container">
+    <h2 id="values-title" class="section-title reveal">Наши принципы</h2>
+    <ul class="value-grid">
+      <li class="value-card reveal"><span class="value-icon" aria-hidden="true">⏱</span><h3>Время в каждом шаге</h3><p>Если шаг занимает время, рядом есть таймер. Не нужно держать цифры в голове.</p></li>
+      <li class="value-card reveal"><span class="value-icon" aria-hidden="true">⚖</span><h3>Точные пропорции</h3><p>Калькулятор пересчитывает ингредиенты под нужное число порций.</p></li>
+      <li class="value-card reveal"><span class="value-icon" aria-hidden="true">✓</span><h3>Проверено на кухне</h3><p>Каждый рецепт готовим минимум дважды и уточняем шаги по комментариям.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="section section-tint" aria-labelledby="process-title">
+  <div class="container two-col">
+    <div class="reveal">
+      <h2 id="process-title" class="section-title">Как появляется рецепт</h2>
+      <ol class="process">
+        <li><strong>Идея.</strong> Выбираем блюдо, которое просят читатели или которое готовят в семье.</li>
+        <li><strong>Пробная готовка.</strong> Записываем граммы, время и всё, что пошло не так.</li>
+        <li><strong>Иллюстрация.</strong> Рисуем блюдо сверху, чтобы было видно, каким оно должно получиться.</li>
+        <li><strong>Публикация.</strong> Добавляем таймеры, пищевую ценность и советы.</li>
+        <li><strong>Обратная связь.</strong> Читаем комментарии и обновляем рецепт.</li>
+      </ol>
+    </div>
+    <div class="reveal">
+      <h2 class="section-title" id="map-title">Карта сайта</h2>
+      <nav aria-labelledby="map-title"><ul class="sitemap"><li><a href="index.html">Главная</a></li><li><a href="recipes.html">Рецепты</a><ul><li><a href="recipe-plov.html">Плов с бараниной</a></li><li><a href="recipe-manty.html">Манты с тыквой и говядиной</a></li><li><a href="recipe-syrniki.html">Сырники со сметаной</a></li><li><a href="recipe-shakshuka.html">Шакшука</a></li><li><a href="recipe-soup.html">Куриный суп с домашней лапшой</a></li><li><a href="recipe-achichuk.html">Салат «Ачичук»</a></li><li><a href="recipe-baursaki.html">Баурсаки</a></li><li><a href="recipe-carrot-cake.html">Морковный торт</a></li></ul></li><li><a href="gallery.html">Галерея</a></li><li><a href="tips.html">Шпаргалка</a></li><li><a href="about.html">О блоге</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <h2 id="faq-title" class="section-title reveal">Частые вопросы</h2>
+    <div class="faq reveal">
+      <details><summary>Можно ли готовить без кухонных весов?</summary><p>Да. В «Шпаргалке» есть таблица мер и конвертер: он переводит стаканы и ложки в граммы для основных продуктов.</p></details>
+      <details><summary>Как работает режим готовки?</summary><p>Он показывает по одному шагу крупным шрифтом. Если в шаге есть время, можно запустить таймер — по окончании прозвучит сигнал. Переключать шаги можно кнопками, стрелками клавиатуры или свайпом.</p></details>
+      <details><summary>Где хранятся избранное и мои комментарии?</summary><p>Только в вашем браузере (localStorage). Мы ничего не отправляем на сервер, поэтому на другом устройстве их не будет.</p></details>
+      <details><summary>Можно ли предложить свой рецепт?</summary><p>Конечно. Напишите нам через <a href="contacts.html#feedback">форму обратной связи</a> и выберите тему «Предложить рецепт».</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo-footer" href="index.html"><svg class="logo-icon" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false"><path class="steam s1" d="M24 20 c-4 -5 4 -8 0 -14"/><path class="steam s2" d="M32 18 c-4 -5 4 -8 0 -14"/><path class="steam s3" d="M40 20 c-4 -5 4 -8 0 -14"/><g class="kazan"><path d="M8 30 h48 c0 14 -10 24 -24 24 s-24 -10 -24 -24z"/><rect x="4" y="26" width="56" height="6" rx="3"/><path class="kazan-handle" d="M4 34 c-3 0 -3 6 2 6 M60 34 c3 0 3 6 -2 6"/><path class="kazan-smile" d="M18 40 q14 8 28 0"/></g></svg><span class="logo-text">Казан <em>и</em> Корица</span></a>
+      <p>Домашние рецепты с понятными шагами, таймерами и калькулятором порций.</p>
+    </div>
+    <nav aria-label="Разделы сайта"><h2 class="footer-title">Разделы</h2><ul><li><a href="index.html">Главная</a></li><li><a href="recipes.html">Рецепты</a></li><li><a href="gallery.html">Галерея</a></li><li><a href="tips.html">Шпаргалка</a></li><li><a href="about.html">О блоге</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+    <div><h2 class="footer-title">Категории</h2><ul><li><a href="recipes.html?cat=breakfast">Завтраки</a></li><li><a href="recipes.html?cat=soup">Супы</a></li><li><a href="recipes.html?cat=main">Горячее</a></li><li><a href="recipes.html?cat=salad">Салаты</a></li><li><a href="recipes.html?cat=baking">Выпечка</a></li><li><a href="recipes.html?cat=dessert">Десерты</a></li></ul></div>
+    <div><h2 class="footer-title">Связь</h2><ul><li><a href="mailto:hello@kazan-korica.example">hello@kazan-korica.example</a></li><li><a href="contacts.html#feedback">Форма обратной связи</a></li><li>Казахстан</li></ul></div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 «Казан и Корица». Учебный проект: рецепты, иллюстрации и комментарии — демонстрационные.</p>
+  </div>
+</footer>
+<button class="back-to-top" type="button" aria-label="Наверх"><span aria-hidden="true">↑</span></button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
